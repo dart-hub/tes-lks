@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --bg:#fff; --text:#111; --card:#f2f2f2; }
+body.dark { --bg:#111; --text:#eee; --card:#222; }
+* { box-sizing: border-box; }
+body { margin:0; max-width:480px; margin-inline:auto; font-family:Arial,sans-serif; background:var(--bg); color:var(--text); }
+header { position:fixed; top:0; left:0; right:0; max-width:480px; margin:auto; padding:12px; font-weight:700; background:var(--bg); border-bottom:1px solid #9993; z-index:10; }
+main { padding:64px 12px 72px; min-height:100vh; overflow:auto; }
+nav { position:fixed; bottom:0; left:0; right:0; max-width:480px; margin:auto; display:grid; grid-template-columns:repeat(4,1fr); background:var(--bg); border-top:1px solid #9993; }
+nav button { border:0; background:transparent; padding:12px; }
+.list { display:grid; gap:10px; }
+.card { background:var(--card); border-radius:10px; padding:10px; }
+.hscroll { display:flex; gap:8px; overflow:auto; padding-bottom:6px; }
+.hscroll .card { min-width:240px; }
+input, select, button { width:100%; padding:10px; margin:4px 0; }
+.muted { font-size:12px; opacity:.7; }

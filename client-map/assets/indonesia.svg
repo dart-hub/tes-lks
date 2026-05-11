@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#b7e3ff"/>
+  <g fill="#7dbf6f" stroke="#4f8f48" stroke-width="2">
+    <ellipse cx="200" cy="350" rx="130" ry="80"/>
+    <ellipse cx="380" cy="390" rx="80" ry="45"/>
+    <ellipse cx="540" cy="390" rx="130" ry="40"/>
+    <ellipse cx="710" cy="360" rx="90" ry="35"/>
+    <ellipse cx="900" cy="330" rx="140" ry="65"/>
+    <ellipse cx="1040" cy="250" rx="55" ry="35"/>
+  </g>
+  <text x="20" y="40" font-size="26" font-family="Arial" fill="#144f7a">Indonesia (Simplified SVG)</text>
+</svg>

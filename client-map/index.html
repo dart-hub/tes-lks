@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Indonesia Map</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <aside class="panel">
+    <h1>Interactive Map</h1>
+    <p>Double click map to add location.</p>
+    <div class="route-box">
+      <label>From <input id="fromInput" list="locationsList" /></label>
+      <label>To <input id="toInput" list="locationsList" /></label>
+      <datalist id="locationsList"></datalist>
+      <label>Sort
+        <select id="sortBy">
+          <option value="time">Fastest</option>
+          <option value="cost">Cheapest</option>
+        </select>
+      </label>
+      <button id="findRouteBtn" disabled>Find Route</button>
+    </div>
+    <div id="routeResults"></div>
+  </aside>
+
+  <main id="mapStage">
+    <svg id="mapSvg" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+      <g id="viewport">
+        <image href="./assets/indonesia.svg" x="0" y="0" width="1200" height="700" />
+        <g id="connectionsLayer"></g>
+        <g id="locationsLayer"></g>
+      </g>
+    </svg>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

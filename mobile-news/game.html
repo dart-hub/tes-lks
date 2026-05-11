@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Mini Game</title>
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; display:grid; place-items:center; height:100vh; background:#111; color:#fff; }
+    .box { text-align:center; }
+    button { padding:10px 14px; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Offline Mode</h1>
+    <p>No internet. Tap score to play.</p>
+    <h2 id="score">0</h2>
+    <button id="tap">Tap Me</button>
+  </div>
+  <script>
+    let score = 0;
+    const scoreEl = document.getElementById("score");
+    document.getElementById("tap").onclick = () => {
+      score += 1;
+      scoreEl.textContent = String(score);
+    };
+  </script>
+</body>
+</html>

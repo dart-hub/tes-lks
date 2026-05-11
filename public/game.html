@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Offline - Dino Run</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white flex flex-col items-center justify-center min-h-screen">
+    <div class="text-6xl mb-4">🦖</div>
+    <h1 class="text-3xl font-black mb-2">You are Offline</h1>
+    <p class="text-slate-400 mb-8">But don't worry, the game is on!</p>
+    
+    <div class="w-full max-w-md bg-slate-800 p-8 rounded-3xl text-center border border-slate-700">
+        <p class="text-sm">Press <span class="bg-slate-700 px-2 py-1 rounded">SPACE</span> to Jump</p>
+        <div class="h-20 flex items-end justify-center gap-4 mt-8 border-b-2 border-slate-600 overflow-hidden">
+            <div class="text-2xl animate-bounce">🦖</div>
+            <div class="w-8 h-8 bg-green-500 animate-[ping_1s_linear_infinite]"></div>
+            <div class="w-8 h-12 bg-green-500 animate-[ping_1.5s_linear_infinite]"></div>
+        </div>
+    </div>
+    
+    <button onclick="window.location.href='/news'" class="mt-8 text-sky-400 font-bold hover:underline">Try Reconnecting</button>
+</body>
+</html>
